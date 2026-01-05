@@ -1,0 +1,50 @@
+modbus:
+  - name: hub1
+    type: tcp
+    host: 0.0.0.0
+    #host: 127.0.0.1
+    port: 502
+
+    # read
+    sensors:
+      - name: read_status
+        slave: 0
+        address: 294
+        scale: 1
+        data_type: int16
+        scan_interval: 2
+
+    # write
+    lights:
+      - name: light0
+        slave: 0
+        address: 258
+        command_on: 21
+        command_off: 31
+      - name: light1
+        slave: 0
+        address: 258
+        command_on: 22
+        command_off: 32
+    fans:
+      - name: fan
+        slave: 0
+        address: 458
+        command_on: 26
+        command_off: 36
+    switches:
+      - name: shutter0
+        slave: 0
+        address: 658
+        command_on: 51
+        command_off: 41
+      - name: shutter1
+        slave: 0
+        address: 658
+        command_on: 52
+        command_off: 42
+      - name: door
+        slave: 0
+        address: 858
+        command_on: 63
+        command_off: 63
