@@ -1,0 +1,7 @@
+pymodbus==3.11.3
+pyyaml
+pyserial
+PyQt5
+pyqt-switch
+PyInstaller
+flask
